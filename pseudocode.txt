@@ -1,0 +1,32 @@
+START
+
+INPUT student_name
+INPUT grade1
+INPUT grade2
+INPUT grade3
+
+IF information is invalid THEN
+
+    DISPLAY "Invalid information"
+
+ELSE
+
+    average = (grade1 + grade2 + grade3) / 3
+
+    IF average >= 75 THEN
+
+        result = "PASSED"
+
+    ELSE
+
+        result = "FAILED"
+
+    END IF
+
+    DISPLAY student_name
+    DISPLAY average
+    DISPLAY result
+
+END IF
+
+END

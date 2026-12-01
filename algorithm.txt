@@ -1,0 +1,12 @@
+Algorithm: Student Grade Calculator
+1. Start the program.
+2. Ask the user to enter the student's name.
+3. Ask the user to enter three subject grades.
+4. Validate the entered information.
+5. If the information is invalid, display an error message.
+6. Otherwise, calculate the average of the three grades.
+7. Check if the average is greater than or equal to 75.
+8. If yes, display PASSED.
+9. Otherwise, display FAILED.
+10. Display the student's name and average grade.
+11. End the program.
